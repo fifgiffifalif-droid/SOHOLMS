@@ -1,0 +1,16 @@
+using System.Diagnostics;
+
+namespace SohoLmsClient
+{
+    class Program
+    {
+        static void Main()
+        {
+            ProcessStartInfo psi = new ProcessStartInfo();
+            psi.FileName = "msedge.exe";
+            psi.Arguments = "--app=https://soholms.com --start-maximized";
+            psi.UseShellExecute = true;
+            Process.Start(psi);
+        }
+    }
+}
